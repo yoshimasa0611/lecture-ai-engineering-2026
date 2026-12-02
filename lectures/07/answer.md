@@ -356,8 +356,33 @@ Apply complete! Resources: 0 added, 1 changed, 0 destroyed.
 
 ## 片付け
 
-- 片付けの状況：後で行う（予定の時期：実装課題以降の学習・提出を終了した後）
-- `terraform destroy` の最後の行：未実施
-- state用のバケットの削除：未実施
 
-※ 現在、AWSリソースは稼働中であり、利用料金が発生する可能性がある。今後AWSを使用しないと決めた段階で、公式教材の手順に従い、Terraformリソースとstate用S3バケットを削除する。
+片付けの状況：実施済み（2026年12月2日）
+
+terraform plan -destroy の結果：Plan: 0 to add, 0 to change, 36 to destroy.
+
+terraform destroy の最後の行：Destroy complete! Resources: 36 destroyed.
+
+state用のバケットの削除：完了
+
+オブジェクトバージョン：16件削除
+
+削除マーカー：9件削除
+
+S3バケット自体の削除：完了
+
+AWSリソースの残存確認：
+
+Lambda：残存なし
+
+CloudFront：残存なし
+
+API Gateway：残存なし
+
+Cognito：残存なし
+
+CloudWatch Logs（対象のLambda）：残存なし
+
+S3バケット：残存なし
+
+基礎課題および実装課題の完了・提出後、公式教材の手順に従ってAWSリソースを削除した。Terraform管理の36リソースとstate保存用S3バケットの削除を確認し、主要な関連サービスについて残存確認を行った。
